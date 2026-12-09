@@ -1,0 +1,240 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{49666F7E-7C54-4211-B26A-49ABA22AE9BB}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>farmer__s_registration_system</RootNamespace>
+    <AssemblyName>farmer %27s registration system</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoWin32Manifest>true</NoWin32Manifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CR farmercrop.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CR farmercrop.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CRfarmeractivity.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CRfarmeractivity.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CRfarmerfiltered1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CRfarmerfiltered1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CRfarmertraining.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CRfarmertraining.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="farmeractivity.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="farmeractivity.Designer.cs">
+      <DependentUpon>farmeractivity.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FarmerActiviytyfiltered.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FarmerActiviytyfiltered.Designer.cs">
+      <DependentUpon>FarmerActiviytyfiltered.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Farmercropfiltered.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Farmercropfiltered.Designer.cs">
+      <DependentUpon>Farmercropfiltered.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Farmerfiltered.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Farmerfiltered.Designer.cs">
+      <DependentUpon>Farmerfiltered.cs</DependentUpon>
+    </Compile>
+    <Compile Include="farmertraining.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="farmertraining.Designer.cs">
+      <DependentUpon>farmertraining.cs</DependentUpon>
+    </Compile>
+    <Compile Include="farmer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="farmer.Designer.cs">
+      <DependentUpon>farmer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FarmerCrop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FarmerCrop.Designer.cs">
+      <DependentUpon>FarmerCrop.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Farmertrainingreport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Farmertrainingreport.Designer.cs">
+      <DependentUpon>Farmertrainingreport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRallfarmer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRallfarmer.Designer.cs">
+      <DependentUpon>FRallfarmer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportfiltered.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportfiltered.Designer.cs">
+      <DependentUpon>Reportfiltered.cs</DependentUpon>
+    </Compile>
+    <Compile Include="menuform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="menuform.Designer.cs">
+      <DependentUpon>menuform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Settings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings.Designer.cs">
+      <DependentUpon>Settings.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="CR farmercrop.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CR farmercrop.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRfarmeractivity.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CRfarmeractivity.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRfarmerfiltered1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CRfarmerfiltered1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CRfarmertraining.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CRfarmertraining.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="farmeractivity.resx">
+      <DependentUpon>farmeractivity.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FarmerActiviytyfiltered.resx">
+      <DependentUpon>FarmerActiviytyfiltered.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Farmercropfiltered.resx">
+      <DependentUpon>Farmercropfiltered.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Farmerfiltered.resx">
+      <DependentUpon>Farmerfiltered.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="farmertraining.resx">
+      <DependentUpon>farmertraining.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="farmer.resx">
+      <DependentUpon>farmer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FarmerCrop.resx">
+      <DependentUpon>FarmerCrop.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Farmertrainingreport.resx">
+      <DependentUpon>Farmertrainingreport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRallfarmer.resx">
+      <DependentUpon>FRallfarmer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportfiltered.resx">
+      <DependentUpon>Reportfiltered.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="menuform.resx">
+      <DependentUpon>menuform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Settings.resx">
+      <DependentUpon>Settings.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
